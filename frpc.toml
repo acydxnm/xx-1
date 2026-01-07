@@ -1,0 +1,11 @@
+ highlighter-hljsserverAddr = "140.238.86.72"				# 服务端公网IP地址，可自行配置
+serverPort = 7000					# 服务端通信端口，可自行配置
+auth.method = "token"
+auth.token = "acydxnm"  			# token 与服务端保持一直
+
+[proxies]]							
+name = "jellyfin"					# 需要内网穿透的容器名称
+type = "tcp"						# 穿透类型
+localIP = "192.168.31.248"			# 本地监听地址和端口
+localPort = 8096					# jellyfin的端口号
+remotePort = 8096   				# 服务端给jellyfin映射的端口号
